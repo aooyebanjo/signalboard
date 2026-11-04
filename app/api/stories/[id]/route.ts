@@ -10,7 +10,7 @@ const paramsSchema = z.object({
 
 interface StoryRouteContext {
   params: Promise<{
-    id: number
+    id: string
   }>;
 };
 
@@ -18,8 +18,11 @@ export async function GET(request: Request, context: StoryRouteContext) {
   // Parse the story ID from the request URL
   const params = await context.params;
 
+  // Convert the story ID to a number
+  const storyId = Number(params.id);
+
   // Parse the story ID from the request URL
-  const result = paramsSchema.safeParse(params);
+  const result = paramsSchema.safeParse({ id: storyId });
 
   try {
     // If the story ID is invalid, return a 400 response with the error message
