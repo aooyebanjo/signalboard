@@ -1,3 +1,5 @@
+import { Suspense } from "react"; 
+
 import { PageHeader } from "@/components/ui/page-header";
 
 import { LocationSearch } from "@/features/locations/components/location-search";
@@ -11,8 +13,9 @@ export default function LocationsPage() {
       />
 
       <div className="mt-6">
-        <LocationSearch 
-        />
+        <Suspense fallback={<p>Loading Location Search...</p>}>
+          <LocationSearch />
+        </Suspense>
       </div>
     </section>
   );

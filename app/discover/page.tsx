@@ -1,30 +1,24 @@
-import { Input } from "@/components/ui/input";
-import { PageHeader } from "@/components/ui/page-header";
 
+import { Suspense } from "react";
+
+/**
+ * DiscoverPageClient component to search for stories, developers, and locations
+ */
+import { 
+  DiscoverPageClient, 
+} from "@/features/discover/components/discover-page-client";
+
+/**
+ * React component for the DiscoverPage component
+ */
 export default function DiscoverPage() {
+
+  /**
+   * Return the DiscoverPageClient component with the initial query and category
+   */
   return (
-    <section className="p-4 sm:p-6 md:p-8">
-      <div>
-        <PageHeader
-          title="Discover"
-          description="Search and explore stories from multiple data sources."
-        />
-      </div>
-
-      <div className="mt-8 max-w-xl">
-        <label
-           htmlFor="story-search"
-           className="mb-2 block text-sm font-medium text-slate-700"
-         >
-          Search Stories
-        </label>
-
-        <Input
-          id="story-search"
-          type="search"
-          placeholder="Search stories..."
-        />
-      </div>
-    </section>
+    <Suspense fallback={<p>Loading Discover Page...</p>}>
+      <DiscoverPageClient />
+    </Suspense>
   );
 }

@@ -1,3 +1,5 @@
+import { Suspense } from "react"; 
+
 import { DeveloperSearch } from "@/features/developers/components/developer-search";
 
 /**
@@ -25,8 +27,9 @@ export default function DevelpersPage() {
       </div>
 
       {/* Developer search component */}
-      <DeveloperSearch 
-      />
+      <Suspense fallback={<p>Loading Developer Search...</p>}>
+        <DeveloperSearch />
+      </Suspense>
     </section>
   );
 };

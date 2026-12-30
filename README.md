@@ -75,6 +75,46 @@ The dashboard uses a sample of recent Hacker News top stories and retrieves GitH
 
 Analytics are calculated from the retrieved datasets and are not intended to represent historical trends.
 
+### Discover — Multi-Source Search
+
+Discover provides a unified search experience across technology news,
+developer profiles, and geographic locations.
+
+#### Features
+
+- Unified search across Hacker News, GitHub, and Geoapify.
+- Debounced search input to reduce unnecessary API requests.
+- URL-based search state supporting deep linking, page refreshes,
+  and browser navigation.
+- Category-specific filtering and pagination.
+- Independent infinite queries for multi-source search results.
+- Result deduplication using composite identifiers.
+- TanStack Query caching, background fetching, and request cancellation.
+- Runtime request and response validation using Zod.
+- Server-side API adapters with normalized response contracts.
+- Structured error handling for upstream failures, timeouts,
+  and rate limits.
+- Loading, empty, error, and recovery states.
+- Automated route, component, schema, and utility tests.
+
+#### Technical Highlights
+
+Discover demonstrates the integration of multiple external APIs
+through a controlled server-side API boundary, with independent
+client-side query management and fault isolation.
+
+Key architectural decisions include:
+
+- Separating draft search state from committed URL state.
+- Using independent queries to isolate upstream service failures.
+- Normalizing external API responses into a common application contract.
+- Protecting private API credentials through server-only modules.
+- Implementing category-specific pagination strategies.
+- Using runtime validation alongside TypeScript static type checking.
+
+For additional implementation details, see the
+[Discover Architecture Documentation](docs/features/discover.md).
+
 ### Architecture
 
 The Locations feature follows the same layered architecture as the rest of SignalBoard:
@@ -157,6 +197,15 @@ features/
 │   ├── components/
 │   ├── hooks/
 │   ├── schemas/
+│   ├── types/
+│   └── utils/
+├── discover/
+│   ├── api/
+│   ├── components/
+│   ├── errors/
+│   ├── hooks/
+│   ├── schemas/
+│   ├── test/
 │   ├── types/
 │   └── utils/
 ├── locations/
@@ -603,6 +652,142 @@ npm run test:run
 ```
 
 Runs the test suite once without watch mode.
+
+## Testing and Code Quality
+
+SignalBoard uses automated testing, static type checking, linting,
+and production build verification to maintain application reliability
+and code quality.
+
+### Testing Tools
+
+| Tool | Responsibility |
+| --- | --- |
+| Vitest | Automated test execution |
+| React Testing Library | Component behavior and user interaction testing |
+| V8 Coverage | Production code coverage measurement |
+| TypeScript | Static type checking |
+| ESLint | Static code analysis |
+| Next.js | Production build verification |
+
+### Run the Entire Test Suite
+
+```bash
+npx vitest run
+```
+
+### Run Discover Tests
+
+```bash
+npm run test:discover
+```
+
+### Run Discover Route Tests
+
+```bash
+npm run test:discover:route
+```
+
+### Generate Discover Coverage
+
+```bash
+npm run test:coverage:discover
+```
+
+The HTML coverage report is generated at:
+
+`coverage/index.html`
+
+The current coverage configuration targets Discover production modules.
+
+### Type Checking
+
+```bash
+npx tsc --noEmit
+```
+
+### Linting
+
+```bash
+npm run lint
+```
+
+### Production Build
+
+```bash
+npm run build
+```
+
+### Start the Production Application
+
+```bash
+npm run start
+```
+
+### Testing Strategy
+
+The automated test suite includes:
+
+- Route handler tests.
+- React component tests.
+- Schema validation tests.
+- Utility function tests.
+- Request parameter validation.
+- Pagination boundary verification.
+- Error response verification.
+- Request cancellation and signal propagation.
+- Query retry behavior.
+- Result flattening and deduplication.
+
+External API dependencies are mocked where appropriate to support
+deterministic, isolated, and repeatable testing.
+
+### Testing Principles
+
+The project applies several software testing principles:
+
+- Arrange, Act, Assert (AAA).
+- Test isolation and order independence.
+- Behavior-focused assertions.
+- Boundary value analysis.
+- Equivalence partitioning.
+- Parameterized testing.
+- Regression testing.
+- Coverage-driven identification of untested code.
+
+### Known Testing Limitations
+
+The current automated test coverage is not exhaustive.
+
+Future improvements include additional direct tests for upstream
+API adapters, asynchronous query hooks, URL state synchronization,
+and browser-based end-to-end workflows.
+
+Mocked route tests do not independently verify live external API
+availability or credential validity.
+
+## Architecture Documentation
+
+SignalBoard includes technical documentation describing feature
+architecture, implementation strategies, design decisions, and
+engineering trade-offs.
+
+### Feature Documentation
+
+| Feature | Documentation |
+| --- | --- |
+| Discover | [Discover Architecture](docs/features/discover.md) |
+
+### Architectural Decision Records (ADRs)
+
+Architectural Decision Records document significant technical
+decisions, their rationale, alternatives considered, and consequences.
+
+| ADR | Decision | Status |
+| --- | --- | --- |
+| 0001 | [URL-Based Discover Search State](docs/adr/0001-discover-url-state.md) | Accepted |
+| 0002 | [Independent Multi-Source Discover Queries](docs/adr/0002-independent-discover-queries.md) | Accepted |
+| 0003 | [Server-Side Discover API Boundary](docs/adr/0003-discover-api-boundary.md) | Accepted |
 
 ## Project Status
 
