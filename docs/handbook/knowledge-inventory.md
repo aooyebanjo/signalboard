@@ -1257,3 +1257,5 @@ during technical article development and K.17.
 [Return to Handbook Home](README.md)
 
 [View Handbook Roadmap](roadmap.md)
+
+[View the Engineering Pattern Index](engineering-pattern-index.md)

@@ -348,8 +348,24 @@ Bookmarks feature is implemented.
 
 ## Engineering Pattern Index
 
-This section provides a problem-oriented reference to engineering
-patterns demonstrated throughout SignalBoard.
+The Engineering Pattern Index provides multiple discovery
+paths for locating reusable engineering knowledge.
+
+Patterns can be discovered by:
+
+- Technology.
+- Engineering problem.
+- SignalBoard feature.
+- Troubleshooting scenario.
+- Professional task requirement.
+- Engineering decision.
+- Technical keyword.
+
+Use the index when investigating an implementation
+requirement, revising a technical concept, or diagnosing
+unexpected application behavior.
+
+[Explore the Engineering Pattern Index](engineering-pattern-index.md)
 
 ### Data Fetching and Asynchronous Operations
 

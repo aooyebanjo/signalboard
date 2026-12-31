@@ -6,9 +6,10 @@
 
 ## Current Focus
 
-- Completed milestone: K.2 — Engineering Knowledge Inventory
-- Current milestone: K.3 — Engineering Pattern Index
-- Next milestone: K.4 — JavaScript Engineering Patterns
+- Completed milestone: K.3 — Engineering Pattern Index
+- Current milestone: K.4 — JavaScript Engineering Patterns
+- Current sub-milestone: K.4.1 — Closures and Lexical Scope
+- Next milestone: K.5 — TypeScript Engineering Patterns
 
 ## Table of Contents
 
@@ -358,11 +359,24 @@ of their exact implementation names.
 
 ### Sub-milestones
 
-- [ ] K.3.1 — Establish technology-based navigation
-- [ ] K.3.2 — Establish problem-based navigation
-- [ ] K.3.3 — Establish feature-based navigation
-- [ ] K.3.4 — Establish troubleshooting navigation
-- [ ] K.3.5 — Connect the index to the knowledge inventory
+- [x] K.3.1 — Establish technology-based navigation
+- [x] K.3.2 — Establish problem-based navigation
+- [x] K.3.3 — Establish feature-based navigation
+- [x] K.3.4 — Establish troubleshooting navigation
+- [x] K.3.5 — Connect the index to the knowledge inventory
+
+### Completion Notes
+
+The Engineering Pattern Index establishes centralized
+navigation across engineering technologies, problems,
+features, troubleshooting scenarios, professional
+tasks, and technical keywords.
+
+Planned article paths will be converted into working
+Markdown links as individual articles are completed.
+
+Final navigation and source-reference verification
+will be performed during K.17.
 
 ### Navigation Architecture
 
