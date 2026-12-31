@@ -2982,10 +2982,10 @@ the handbook.
 
 ### TypeScript
 
-- `../typescript/generics.md`
-- `../typescript/utility-types.md`
-- `../typescript/unknown-and-never.md`
-- `../typescript/discriminated-unions.md`
+- [Generics](../typescript/generics.md)
+- [Utility ](../typescript/utility-types.md)
+- [Unknown and Never](../typescript/unknown-and-never.md)
+- [Discriminated Unions](../typescript/discriminated-unions.md)
 
 ### React
 

@@ -160,8 +160,8 @@ that the article has already been completed.
 
 | Engineering Pattern | Handbook Article |
 |---|---|
-| Generics | `typescript/generics.md` |
-| Discriminated unions | `typescript/discriminated-unions.md` |
+| Generics | [View article](typescript/generics.md) |
+| Discriminated Unions | [View article](typescript/discriminated-unions.md) |
 | Type narrowing | `typescript/type-narrowing.md` |
 | Utility types | `typescript/utility-types.md` |
 | Type assertions | `typescript/type-assertions.md` |
@@ -1138,15 +1138,228 @@ but do not replace it.
 
 | Search Keyword | Primary Article |
 |---|---|
-| Generic parameter, constraint | `typescript/generics.md` |
-| Discriminant, tagged union | `typescript/discriminated-unions.md` |
-| typeof, instanceof, type guard | `typescript/type-narrowing.md` |
-| Partial, Pick, Omit, Record, Exclude | `typescript/utility-types.md` |
-| ReturnType, Awaited | `typescript/utility-types.md` |
-| as, type assertion | `typescript/type-assertions.md` |
-| unknown, never | `typescript/unknown-and-never.md` |
-| assertNever, exhaustive switch | `typescript/exhaustive-checking.md` |
-| Type erasure, runtime type safety | `typescript/compile-time-vs-runtime.md` |
+| Generics, type parameters, type inference | [Generics](typescript/generics.md) |
+| Generic constraints, extends, keyof, T[K] | [Generics](typescript/generics.md) |
+| Generic React components and hooks | [Generics](typescript/generics.md) |
+| Generic API responses and schema inference | [Generics](typescript/generics.md) |
+| Generic conditional types, mapped types, infer | [Generics](typescript/generics.md) |
+| Generic variance and type compatibility | [Generics](typescript/generics.md) |
+| Discriminated unions, tagged unions, discriminants | [Discriminated Unions](typescript/discriminated-unions.md) |
+| Domain variants and heterogeneous search results | [Discriminated Unions](typescript/discriminated-unions.md) |
+| Making invalid states unrepresentable | [Discriminated Unions](typescript/discriminated-unions.md) |
+| Discriminated reducer actions | [Discriminated Unions](typescript/discriminated-unions.md) |
+| Mutually exclusive React component props | [Discriminated Unions](typescript/discriminated-unions.md) |
+| Zod discriminatedUnion and safeParse | [Discriminated Unions](typescript/discriminated-unions.md) |
+| Discriminated application states and state transitions | [Discriminated Unions](typescript/discriminated-unions.md) |
+| Versioned persistence models and schema migration | [Discriminated Unions](typescript/discriminated-unions.md) |
+| Type narrowing, control-flow analysis | [Type Narrowing](typescript/type-narrowing.md) |
+| typeof, instanceof, in operator narrowing | [Type Narrowing](typescript/type-narrowing.md) |
+| Equality narrowing, truthiness narrowing | [Type Narrowing](typescript/type-narrowing.md) |
+| Null and undefined narrowing | [Type Narrowing](typescript/type-narrowing.md) |
+| Custom type guards, type predicates, is keyword | [Type Narrowing](typescript/type-narrowing.md) |
+| Assertion functions, asserts keyword | [Type Narrowing](typescript/type-narrowing.md) |
+| Inferred type predicates | [Type Narrowing](typescript/type-narrowing.md) |
+| Generic type narrowing | [Type Narrowing](typescript/type-narrowing.md) |
+| Narrowing external API responses, unknown types | [Type Narrowing](typescript/type-narrowing.md) |
+| Type narrowing in React and TanStack Query | [Type Narrowing](typescript/type-narrowing.md) |
+| Compile-time narrowing vs runtime validation | [Type Narrowing](typescript/type-narrowing.md) |
+| Debugging type narrowing and unsafe type assumptions | [Type Narrowing](typescript/type-narrowing.md) |
+| Utility types, derived types, type composition | [Utility Types](typescript/utility-types.md) |
+| Partial, optional properties, partial updates | [Utility Types](typescript/utility-types.md) |
+| Required, required properties, configuration defaults | [Utility Types](typescript/utility-types.md) |
+| Readonly, compile-time immutability, Object.freeze | [Utility Types](typescript/utility-types.md) |
+| Pick, Omit, property selection, property exclusion | [Utility Types](typescript/utility-types.md) |
+| Record, typed dictionaries, exhaustive mappings | [Utility Types](typescript/utility-types.md) |
+| Record vs Map, dynamic dictionaries | [Utility Types](typescript/utility-types.md) |
+| Exclude, Extract, union transformations | [Utility Types](typescript/utility-types.md) |
+| NonNullable, nullable type transformations | [Utility Types](typescript/utility-types.md) |
+| ReturnType, function return type inference | [Utility Types](typescript/utility-types.md) |
+| Parameters, function parameter tuples | [Utility Types](typescript/utility-types.md) |
+| ConstructorParameters, InstanceType | [Utility Types](typescript/utility-types.md) |
+| Awaited, asynchronous return type inference | [Utility Types](typescript/utility-types.md) |
+| Uppercase, Lowercase, Capitalize, Uncapitalize | [Utility Types](typescript/utility-types.md) |
+| NoInfer, generic inference control | [Utility Types](typescript/utility-types.md) |
+| ThisParameterType, OmitThisParameter, ThisType | [Utility Types](typescript/utility-types.md) |
+| Mapped types, keyof, indexed access types | [Utility Types](typescript/utility-types.md) |
+| Conditional types, infer, distributive conditional types | [Utility Types](typescript/utility-types.md) |
+| Custom utility types, utility type composition | [Utility Types](typescript/utility-types.md) |
+| DeepPartial, shallow vs recursive type transformations | [Utility Types](typescript/utility-types.md) |
+| DistributiveOmit, discriminated union transformations | [Utility Types](typescript/utility-types.md) |
+| Utility types in React props and state | [Utility Types](typescript/utility-types.md) |
+| Utility types in API request and response modeling | [Utility Types](typescript/utility-types.md) |
+| Utility types with Zod and TanStack Query | [Utility Types](typescript/utility-types.md) |
+| Compile-time type safety vs runtime data safety | [Utility Types](typescript/utility-types.md) |
+| Utility type debugging, expectTypeOf, ts-expect-error | [Utility Types](typescript/utility-types.md) |
+| Type-checking performance, type erasure | [Utility Types](typescript/utility-types.md) |
+| Type assertions, as keyword, developer type assumptions | [Type Assertions](typescript/type-assertions.md) |
+| Type assertions vs runtime type conversions | [Type Assertions](typescript/type-assertions.md) |
+| Type annotations vs inference vs assertions | [Type Assertions](typescript/type-assertions.md) |
+| Type assertions vs type narrowing | [Type Assertions](typescript/type-assertions.md) |
+| Angle bracket assertions, TSX assertion syntax | [Type Assertions](typescript/type-assertions.md) |
+| Assertion compatibility, structural type compatibility | [Type Assertions](typescript/type-assertions.md) |
+| Double assertions, unknown intermediate assertions | [Type Assertions](typescript/type-assertions.md) |
+| Non-null assertions, postfix exclamation operator | [Type Assertions](typescript/type-assertions.md) |
+| Definite assignment assertions, property initialization | [Type Assertions](typescript/type-assertions.md) |
+| Const assertions, as const, literal type widening | [Type Assertions](typescript/type-assertions.md) |
+| Readonly tuples, literal type preservation | [Type Assertions](typescript/type-assertions.md) |
+| Deriving union types from constant arrays | [Type Assertions](typescript/type-assertions.md) |
+| Const assertions vs Readonly vs Object.freeze | [Type Assertions](typescript/type-assertions.md) |
+| satisfies operator, configuration contract validation | [Type Assertions](typescript/type-assertions.md) |
+| Type annotations vs as vs satisfies | [Type Assertions](typescript/type-assertions.md) |
+| Combining as const and satisfies | [Type Assertions](typescript/type-assertions.md) |
+| Assertion functions, asserts keyword | [Type Assertions](typescript/type-assertions.md) |
+| Generic assertion functions, NonNullable | [Type Assertions](typescript/type-assertions.md) |
+| Assertion functions vs type guards | [Type Assertions](typescript/type-assertions.md) |
+| External API assertions, runtime validation, trust boundaries | [Type Assertions](typescript/type-assertions.md) |
+| Unsafe assertions in discriminated unions | [Type Assertions](typescript/type-assertions.md) |
+| React ref assertions, DOM assertions, event typing | [Type Assertions](typescript/type-assertions.md) |
+| React state initialization, unsafe empty object assertions | [Type Assertions](typescript/type-assertions.md) |
+| TanStack Query data assertions, query status narrowing | [Type Assertions](typescript/type-assertions.md) |
+| Const assertions in query key factories | [Type Assertions](typescript/type-assertions.md) |
+| Next.js request validation, Server and Client boundaries | [Type Assertions](typescript/type-assertions.md) |
+| Unsafe assertions, assertion anti-patterns | [Type Assertions](typescript/type-assertions.md) |
+| Type assertion debugging, strict compiler options | [Type Assertions](typescript/type-assertions.md) |
+| Testing assertion functions, compile-time type testing | [Type Assertions](typescript/type-assertions.md) |
+| Assertion performance, type erasure, runtime safety | [Type Assertions](typescript/type-assertions.md) |
+
+| Unknown type, uncertain values, safe top type | [Unknown and Never](typescript/unknown-and-never.md) |
+| Unknown vs any, preserving type safety | [Unknown and Never](typescript/unknown-and-never.md) |
+| Unknown assignability, unknown type restrictions | [Unknown and Never](typescript/unknown-and-never.md) |
+| Narrowing unknown values, typeof, instanceof, in operator | [Unknown and Never](typescript/unknown-and-never.md) |
+| Object narrowing, null checks, property validation | [Unknown and Never](typescript/unknown-and-never.md) |
+| Custom type guards with unknown | [Unknown and Never](typescript/unknown-and-never.md) |
+| Assertion functions with unknown | [Unknown and Never](typescript/unknown-and-never.md) |
+| Unknown exceptions, useUnknownInCatchVariables | [Unknown and Never](typescript/unknown-and-never.md) |
+| Error normalization, reusable error handling | [Unknown and Never](typescript/unknown-and-never.md) |
+| Unknown vs generics, generic defaults | [Unknown and Never](typescript/unknown-and-never.md) |
+| Unknown in union and intersection types | [Unknown and Never](typescript/unknown-and-never.md) |
+| keyof unknown | [Unknown and Never](typescript/unknown-and-never.md) |
+| Never type, impossible values, bottom type | [Unknown and Never](typescript/unknown-and-never.md) |
+| Never-returning functions, throwing functions | [Unknown and Never](typescript/unknown-and-never.md) |
+| Never vs void vs undefined | [Unknown and Never](typescript/unknown-and-never.md) |
+| Never return type inference | [Unknown and Never](typescript/unknown-and-never.md) |
+| Never assignability, top and bottom types | [Unknown and Never](typescript/unknown-and-never.md) |
+| Never in union and intersection types | [Unknown and Never](typescript/unknown-and-never.md) |
+| Impossible intersections, conflicting discriminants | [Unknown and Never](typescript/unknown-and-never.md) |
+| Never in conditional types, union filtering | [Unknown and Never](typescript/unknown-and-never.md) |
+| Never in utility types, Exclude, Extract | [Unknown and Never](typescript/unknown-and-never.md) |
+| Mapped types, property filtering with never | [Unknown and Never](typescript/unknown-and-never.md) |
+| IsNever utility type, detecting never | [Unknown and Never](typescript/unknown-and-never.md) |
+| Tuple wrapping, preventing distributive conditional types | [Unknown and Never](typescript/unknown-and-never.md) |
+| Never in control-flow analysis, unreachable branches | [Unknown and Never](typescript/unknown-and-never.md) |
+| Exhaustive checking, assertNever pattern | [Unknown and Never](typescript/unknown-and-never.md) |
+| Mutually exclusive properties, optional never properties | [Unknown and Never](typescript/unknown-and-never.md) |
+| Unknown API responses, Zod runtime validation | [Unknown and Never](typescript/unknown-and-never.md) |
+| Unknown in Next.js route handlers, request validation | [Unknown and Never](typescript/unknown-and-never.md) |
+| Browser storage validation, unknown JSON data | [Unknown and Never](typescript/unknown-and-never.md) |
+| Never in React component state, exhaustive rendering | [Unknown and Never](typescript/unknown-and-never.md) |
+| Unknown and TanStack Query, query function validation | [Unknown and Never](typescript/unknown-and-never.md) |
+| Unknown and Server/Client Component boundaries | [Unknown and Never](typescript/unknown-and-never.md) |
+| Unexpected never inference, never arrays, useState | [Unknown and Never](typescript/unknown-and-never.md) |
+| Unknown and never anti-patterns, unsafe assertions | [Unknown and Never](typescript/unknown-and-never.md) |
+| Debugging unknown and never, intermediate types | [Unknown and Never](typescript/unknown-and-never.md) |
+| Testing unknown and never, runtime and compile-time tests | [Unknown and Never](typescript/unknown-and-never.md) |
+| Exhaustive checking, closed types, finite union handling | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Exhaustive switch statements, never assignments | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Detecting unhandled union members | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| assertNever engineering pattern | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Exhaustive assignments vs assertNever | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| satisfies never, compile-time exhaustiveness | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Unsafe as never assertions | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Exhaustive discriminated union handling | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Exhaustive asynchronous application states | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Exhaustive if statements, early returns, guard clauses | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Mutually exclusive states vs exhaustive state handling | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Exhaustive Record mappings, type-safe lookup tables | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Exhaustive mappings with satisfies | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Combining as const, satisfies and Record | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Deriving union types from configuration | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Switch statements vs lookup tables | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Exhaustive React component rendering | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Exhaustive React reducer actions, useReducer | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Reducer state transitions, pure functions, immutability | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Exhaustive Tailwind component variants | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| TanStack Query exhaustive status handling | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Query status vs fetch status | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Exhaustive fetch status mappings | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Exhaustive API error codes, HTTP status mappings | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Exhaustive sorting and navigation configuration | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Exhaustive checking and Server/Client boundaries | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Exhaustive checking vs runtime validation | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Forward-compatible APIs, explicit unknown variants | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| noImplicitReturns, noFallthroughCasesInSwitch | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| ESLint switch exhaustiveness checking | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Exhaustive enum handling | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Exhaustive checking anti-patterns, broad default branches | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Partial Record vs exhaustive Record | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Debugging unhandled union variants | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Exhaustive runtime test configurations | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Compile-time exhaustiveness testing | [Exhaustive Checking](typescript/exhaustive-checking.md) |
+| Compile-time vs runtime, static vs dynamic guarantees | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| TypeScript execution pipeline, type checking, transformation | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Type erasure, erased TypeScript constructs | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Type checking vs JavaScript emission, noEmitOnError | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Interfaces vs runtime objects | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Classes vs interfaces, runtime constructors | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Structural typing vs runtime identity | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Type annotations vs actual runtime values | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Type assertions vs runtime conversions | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Non-null assertions vs runtime existence checks | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| as const vs Object.freeze, runtime immutability | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| satisfies vs runtime validation | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Generic type erasure, runtime constructors | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Generic constraints vs runtime validation | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Utility types vs runtime object transformations | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Pick and Omit vs sensitive data removal | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Partial vs runtime default values | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Record vs runtime object creation | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Runtime checks and compile-time type narrowing | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| typeof, instanceof, in operator, Array.isArray | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Custom type guards, incorrect type predicates | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Assertion functions vs type assertions | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Unknown at external application boundaries | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Never vs runtime exceptions | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Discriminated unions and runtime discriminants | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Exhaustive checking vs runtime validation | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| TypeScript vs Zod, runtime schema validation | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Schema inference, z.infer, single source of truth | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Zod input and output types, schema transformations | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Zod parse vs safeParse | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Schema validation vs business rule validation | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| External API validation and domain model transformation | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Generic validated API fetchers | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Runtime pagination validation, URL parameter parsing | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Next.js route handler input validation | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Compile-time vs runtime error handling | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Unknown runtime exceptions, catch variable narrowing | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| React props vs runtime validation | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| React state types vs runtime domain constraints | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Controlled inputs, raw input vs validated state | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| TanStack Query type inference vs runtime data | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Query status types vs runtime network activity | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Tailwind compile-time, build-time and runtime responsibilities | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Next.js Server and Client execution boundaries | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Type-only imports vs runtime imports | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Runtime environment variable validation | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Compile-time types vs JavaScript event loop | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Compile-time types vs closures | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Type safety vs asynchronous race conditions | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Type safety vs React stale closures | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Readonly types vs runtime object references | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Compile-time types vs pure function behavior | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Compile-time testing vs runtime testing | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Runtime schema validation tests | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Vitest type testing, expectTypeOf | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Negative type testing, ts-expect-error | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Testing runtime object transformations | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| TypeScript compiler strictness options | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Continuous integration quality gates | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Debugging compile-time errors vs runtime errors | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| IDE type inspection vs debugger value inspection | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Runtime validation performance | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Type safety vs application security | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Type safety vs runtime performance | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
+| Application trust boundaries, progressive data validation | [Compile-Time vs Runtime](typescript/compile-time-vs-runtime.md) |
 
 ### React
 

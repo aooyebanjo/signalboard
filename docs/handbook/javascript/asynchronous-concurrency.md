@@ -5460,11 +5460,11 @@ continuing through the handbook.
 
 ### TypeScript
 
-- `../typescript/generics.md`
-- `../typescript/discriminated-unions.md`
-- `../typescript/type-narrowing.md`
-- `../typescript/utility-types.md`
-- `../typescript/unknown-and-never.md`
+- [Generics](../typescript/generics.md)
+- [Discriminated Unions](../typescript/discriminated-unions.md)
+- [Type Narrowing](../typescript/type-narrowing.md)
+- [Utility Types](../typescript/utility-types.md)
+- [Unknown and Never](../typescript/unknown-and-never.md)
 
 ### React
 

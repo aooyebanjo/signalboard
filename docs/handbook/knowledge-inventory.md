@@ -576,14 +576,14 @@ appropriate primary articles.
 
 | Concept | Article | Priority |
 |---|---|---|
-| Generics | typescript/generics.md | Essential |
-| Discriminated unions | typescript/discriminated-unions.md | Essential |
-| Type narrowing | typescript/type-narrowing.md | Essential |
-| Utility types | typescript/utility-types.md | Essential |
-| Type assertions | typescript/type-assertions.md | Supporting |
-| Unknown and never | typescript/unknown-and-never.md | Essential |
-| Exhaustive checking | typescript/exhaustive-checking.md | Supporting |
-| Compile-time versus runtime | typescript/compile-time-vs-runtime.md | Essential |
+| Generics | [View article](typescript/generics.md) | Essential | Draft |
+| Discriminated Unions | [View article](typescript/discriminated-unions.md) | Essential | Draft |
+| Type narrowing | [View article](typescript/type-narrowing.md) | Essential | Draft |
+| Utility Types | [View article](typescript/utility-types.md) | Essential | Draft |
+| Type Assertions | [View article](typescript/type-assertions.md) | Essential | Draft |
+| Unknown and Never | [View article](typescript/unknown-and-never.md) | Essential | Draft |
+| Exhaustive Checking | [View article](typescript/exhaustive-checking.md) | Essential | Draft |
+| Compile-Time vs Runtime | [View article](typescript/compile-time-vs-runtime.md) | Essential | Draft |
 
 ### Supporting Concepts
 

@@ -4026,11 +4026,11 @@ through the handbook.
 
 ### TypeScript
 
-- `../typescript/generics.md`
-- `../typescript/utility-types.md`
-- `../typescript/type-narrowing.md`
-- `../typescript/unknown-and-never.md`
-- `../typescript/discriminated-unions.md`
+- [Generics](../typescript/generics.md)
+- [Utility Types](../typescript/utility-types.md)
+- [Type Narrowing](../typescript/type-narrowing.md)
+- [Unknown and Never](../typescript/unknown-and-never.md)
+- [Discriminated Unions](../typescript/discriminated-unions.md)
 
 ### React
 

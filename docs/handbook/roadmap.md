@@ -531,13 +531,13 @@ application development, domain modeling, and API integration.
 
 ### Planned Articles
 
-- [ ] `generics.md`
-- [ ] `discriminated-unions.md`
-- [ ] `type-narrowing.md`
-- [ ] `utility-types.md`
-- [ ] `type-assertions.md`
-- [ ] `unknown-and-never.md`
-- [ ] `exhaustive-checking.md`
+- [x] `generics.md`
+- [x] `discriminated-unions.md`
+- [x] `type-narrowing.md`
+- [x] `utility-types.md`
+- [x] `type-assertions.md`
+- [x] `unknown-and-never.md`
+- [x] `exhaustive-checking.md`
 - [ ] `compile-time-vs-runtime.md`
 
 ### Proposed Learning Sequence

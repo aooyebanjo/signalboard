@@ -2938,8 +2938,11 @@ Requirements:
 
 ### TypeScript
 
-- Generics — planned: ../typescript/generics.md
-- Type Narrowing — planned: ../typescript/type-narrowing.md
+- [Generics](../typescript/generics.md)
+- [Type Narrowing](../typescript/type-narrowing.md)
+- [Unknown and Never](../typescript/unknown-and-never.md)
+- [Exhaustive Checking](../typescript/exhaustive-checking.md)
+- [Compile-Time vs Runtime](../typescript/compile-time-vs-runtime.md)
 
 ### React
 

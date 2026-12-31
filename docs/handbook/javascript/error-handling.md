@@ -6468,12 +6468,13 @@ the existing behavior is understood.
 
 ### TypeScript
 
-- Generics — planned: `../typescript/generics.md`
-- Discriminated Unions — planned: `../typescript/discriminated-unions.md`
-- Type Narrowing — planned: `../typescript/type-narrowing.md`
-- Unknown and Never — planned: `../typescript/unknown-and-never.md`
-- Exhaustive Checking — planned: `../typescript/exhaustive-checking.md`
-- Compile-Time vs Runtime — planned: `../typescript/compile-time-vs-runtime.md`
+- [Generics](../typescript/generics.md)
+- [Discriminated Unions](../typescript/discriminated-unions.md)
+- [Type Narrowing](../typescript/type-narrowing.md)
+- [Type Assertions](../typescript/type-assertions.md)
+- [Unknown and Never](../typescript/unknown-and-never.md)
+- [Exhaustive Checking](../typescript/exhaustive-checking.md)
+- [Compile-Time vs Runtime](../typescript/compile-time-vs-runtime.md)
 
 ### React
 

@@ -4477,10 +4477,11 @@ which operations fail or lose information.
 
 ### TypeScript
 
-- Utility Types — planned: ../typescript/utility-types.md
-- Discriminated Unions — planned: ../typescript/discriminated-unions.md
-- Exhaustive Checking — planned: ../typescript/exhaustive-checking.md
-- Compile-Time vs Runtime — planned: ../typescript/compile-time-vs-runtime.md
+- [Utility Types](../typescript/utility-types.md)
+- [Discriminated Unions](../typescript/discriminated-unions.md)
+- [Type Assertions](../typescript/type-assertions.md)
+- [Exhaustive Checking](../typescript/exhaustive-checking.md)
+- [Compile-Time vs Runtime](../typescript/compile-time-vs-runtime.md)
 
 ### React
 

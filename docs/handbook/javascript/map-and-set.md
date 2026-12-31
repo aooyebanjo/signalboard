@@ -5996,11 +5996,12 @@ continuing through the handbook.
 
 ### TypeScript
 
-- `../typescript/generics.md`
-- `../typescript/utility-types.md`
-- `../typescript/type-narrowing.md`
-- `../typescript/type-assertions.md`
-- `../typescript/compile-time-vs-runtime.md`
+- [Generics](../typescript/generics.md)
+- [Utility Types](../typescript/utility-types.md)
+- [Type Narrowing](../typescript/type-narrowing.md)
+- [Type Assertion](../typescript/type-assertions.md)
+- [Exhaustive Checking](../typescript/exhaustive-checking.md)
+- [Compile-Time vs Runtime](../typescript/compile-time-vs-runtime.md)
 
 ### React
 

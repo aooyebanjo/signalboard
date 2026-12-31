@@ -4825,9 +4825,9 @@ continuing through the handbook.
 
 ### TypeScript
 
-- `../typescript/generics.md`
-- `../typescript/utility-types.md`
-- `../typescript/type-narrowing.md`
+- [Generics](../typescript/generics.md)
+- [Utility Types](../typescript/utility-types.md)
+- [Type Narrowing](../typescript/type-narrowing.md)
 
 ### React
 

@@ -5739,10 +5739,13 @@ tests for the pure core.
 
 ### TypeScript
 
-- Generics — planned: ../typescript/generics.md
-- Discriminated Unions — planned: ../typescript/discriminated-unions.md
-- Type Narrowing — planned: ../typescript/type-narrowing.md
-- Exhaustive Checking — planned: ../typescript/exhaustive-checking.md
+- [Generics](../typescript/generics.md)
+- [Discriminated Unions](../typescript/discriminated-unions.md)
+- [Type Narrowing](../typescript/type-narrowing.md)
+- [Utility Types](../typescript/utility-types.md)
+- [Type Assertions](../typescript/type-assertions.md)
+- [Unknown and Never](../typescript/unknown-and-never.md)
+- [Exhaustive Checking](../typescript/exhaustive-checking.md)
 
 ### React
 
