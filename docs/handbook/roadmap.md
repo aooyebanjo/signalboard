@@ -4,11 +4,11 @@
 > A structured roadmap for consolidating practical software engineering
 > knowledge acquired through the development of SignalBoard.
 
-### Current Focus
+## Current Focus
 
-- Current milestone: K.1 — Handbook Foundation
-- Current sub-milestone: K.1.6 — Debugging Journal Template
-- Next milestone: K.2 — Engineering Knowledge Inventory
+- Completed milestone: K.2 — Engineering Knowledge Inventory
+- Current milestone: K.3 — Engineering Pattern Index
+- Next milestone: K.4 — JavaScript Engineering Patterns
 
 ## Table of Contents
 
@@ -287,14 +287,27 @@ SignalBoard before developing individual technical articles.
 
 ### Sub-milestones
 
-- [ ] K.2.1 — Inventory Technology concepts
-- [ ] K.2.2 — Inventory Developers concepts
-- [ ] K.2.3 — Inventory Locations concepts
-- [ ] K.2.4 — Inventory Analytics concepts
-- [ ] K.2.5 — Inventory Discover concepts
-- [ ] K.2.6 — Inventory shared application patterns
-- [ ] K.2.7 — Inventory testing and debugging concepts
-- [ ] K.2.8 — Consolidate and classify the knowledge inventory
+- [x] K.2.1 — Inventory Technology concepts
+- [x] K.2.2 — Inventory Developers concepts
+- [x] K.2.3 — Inventory Locations concepts
+- [x] K.2.4 — Inventory Analytics concepts
+- [x] K.2.5 — Inventory Discover concepts
+- [x] K.2.6 — Inventory shared application patterns
+- [x] K.2.7 — Inventory testing and debugging concepts
+- [x] K.2.8 — Consolidate and classify the knowledge inventory
+
+### Completion Notes
+
+The initial engineering knowledge inventory has been
+consolidated across all completed SignalBoard features.
+
+Exact source-code references, test references, and
+implementation classifications will be verified
+progressively during technical article development
+and comprehensively during K.17.
+
+The initial inventory is complete. Source-level
+verification remains an ongoing documentation activity.
 
 ### Feature Coverage
 
