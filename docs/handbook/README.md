@@ -231,14 +231,14 @@ Directory: `typescript/`
 
 | Topic | Planned article |
 |---|---|
-| Generics | `generics.md` |
-| Discriminated unions | `discriminated-unions.md` |
-| Type narrowing | `type-narrowing.md` |
-| Utility types | `utility-types.md` |
-| Type assertions | `type-assertions.md` |
-| Unknown and never | `unknown-and-never.md` |
-| Exhaustive checking | `exhaustive-checking.md` |
-| Compile-time and runtime safety | `compile-time-vs-runtime.md` |
+| Generics | [View Article](typescript/generics.md) |
+| Discriminated unions | [View Article](typescript/discriminated-unions.md) |
+| Type narrowing | [View Article](typescript/type-narrowing.md) |
+| Utility types | [View Article](typescript/utility-types.md) |
+| Type assertions | [View Article](typescript/type-assertions.md) |
+| Unknown and never | [View Article](typescript/unknown-and-never.md) |
+| Exhaustive checking | [View Article](typescript/exhaustive-checking.md) |
+| Compile-time and runtime safety | [View Article](typescript/compile-time-vs-runtime.md) |
 
 ### React
 
