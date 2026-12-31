@@ -538,7 +538,7 @@ application development, domain modeling, and API integration.
 - [x] `type-assertions.md`
 - [x] `unknown-and-never.md`
 - [x] `exhaustive-checking.md`
-- [ ] `compile-time-vs-runtime.md`
+- [x] `compile-time-vs-runtime.md`
 
 ### Proposed Learning Sequence
 
