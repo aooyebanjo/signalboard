@@ -535,7 +535,7 @@ Pending final verification.
 
 | Concept | Article | Priority |
 |---|---|---|
-| Closures and lexical scope | javascript/closures-and-lexical-scope.md | Essential |
+| Closures and lexical scope | [View article](javascript/closures-and-lexical-scope.md) | Essential | Draft |
 | Promises | javascript/promises.md | Essential |
 | Async/await | javascript/async-await.md | Essential |
 | Event loop | javascript/event-loop.md | Essential |

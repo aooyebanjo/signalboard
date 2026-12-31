@@ -8,7 +8,8 @@
 
 - Completed milestone: K.3 — Engineering Pattern Index
 - Current milestone: K.4 — JavaScript Engineering Patterns
-- Current sub-milestone: K.4.1 — Closures and Lexical Scope
+- Latest article drafted: K.4.1 — Closures and Lexical Scope
+- Current sub-milestone: K.4.2 — Promises
 - Next milestone: K.5 — TypeScript Engineering Patterns
 
 ## Table of Contents

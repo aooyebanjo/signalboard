@@ -156,6 +156,8 @@ that the article has already been completed.
 | Debouncing | `javascript/debouncing.md` |
 | Error handling | `javascript/error-handling.md` |
 
+| Closures and lexical scope | [View article](javascript/closures-and-lexical-scope.md) |
+
 ### 4.2 TypeScript
 
 | Engineering Pattern | Handbook Article |
@@ -1215,6 +1217,8 @@ but do not replace it.
 | Statements, branches, functions, lines | `testing/code-coverage.md` |
 | Previously corrected defect | `testing/regression-testing.md` |
 | Mutant, surviving mutant | `testing/mutation-testing.md` |
+
+| Closure, lexical environment, captured variable | [Closures and Lexical Scope](javascript/closures-and-lexical-scope.md) |
 
 ---
 
