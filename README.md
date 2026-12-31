@@ -139,6 +139,35 @@ React components and MapLibre
 
 Geoapify API credentials remain on the server and are not exposed to browser-side code.
 
+## Personal Engineering Handbook
+
+SignalBoard also serves as a practical engineering reference
+for modern front-end development and professional software
+engineering practices.
+
+The Personal Engineering Handbook documents:
+
+- JavaScript and TypeScript concepts.
+- React component, hook, and state management patterns.
+- Next.js rendering, routing, and architectural patterns.
+- TanStack Query caching, pagination, and asynchronous state.
+- Tailwind CSS styling and responsive layouts.
+- API integration, runtime validation, and resilience.
+- Software architecture and design principles.
+- Automated testing strategies.
+- Debugging and troubleshooting experiences.
+- Professional engineering workflows.
+- Interview preparation and independent practice exercises.
+
+The handbook connects engineering concepts to actual
+SignalBoard implementations, automated tests, architectural
+decisions, and practical professional use cases.
+
+**[Explore the Personal Engineering Handbook](docs/handbook/README.md)**
+
+The handbook is a living reference that evolves alongside
+the SignalBoard application.
+
 ### Testing
 
 Locations includes unit and integration tests using Vitest and React Testing Library, covering:
