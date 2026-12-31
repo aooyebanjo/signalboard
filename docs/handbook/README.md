@@ -213,17 +213,17 @@ Directory: `javascript/`
 
 | Topic | Planned article |
 |---|---|
-| Lexical scope and closures | `closures-and-lexical-scope.md` |
-| Promises | `promises.md` |
-| Async and await | `async-await.md` |
-| Event loop and microtasks | `event-loop.md` |
-| Asynchronous concurrency | `asynchronous-concurrency.md` |
-| Map and Set | `map-and-set.md` |
-| Array transformations | `array-transformations.md` |
-| Immutability | `immutability.md` |
-| Pure functions | `pure-functions.md` |
-| Debouncing | `debouncing.md` |
-| Error handling | `error-handling.md` |
+| Lexical scope and closures | [View Article](javascript/closures-and-lexical-scope.md) |
+| Promises | [View Article](javascript/promises.md) |
+| Async and await | [View Article](javascript/async-await.md) |
+| Event loop and microtasks | [View Article](javascript/event-loop.md) |
+| Asynchronous concurrency | [View Article](javascript/asynchronous-concurrency.md) |
+| Map and Set | [View Article](javascript/map-and-set.md) |
+| Array transformations | [View Article](javascript/array-transformations.md) |
+| Immutability | [View Article](javascript/immutability.md) |
+| Pure functions | [View Article](javascript/pure-functions.md) |
+| Debouncing | [View Article](javascript/debouncing.md) |
+| Error handling | [View Article](javascript/error-handling.md) |
 
 ### TypeScript
 

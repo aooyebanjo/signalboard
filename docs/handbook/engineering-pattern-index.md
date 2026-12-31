@@ -144,19 +144,17 @@ that the article has already been completed.
 
 | Engineering Pattern | Handbook Article |
 |---|---|
-| Closures and lexical scope | `javascript/closures-and-lexical-scope.md` |
-| Promises | `javascript/promises.md` |
-| Async/await | `javascript/async-await.md` |
-| Event loop | `javascript/event-loop.md` |
-| Asynchronous concurrency | `javascript/asynchronous-concurrency.md` |
-| Map and Set | `javascript/map-and-set.md` |
-| Array transformations | `javascript/array-transformations.md` |
-| Immutability | `javascript/immutability.md` |
-| Pure functions | `javascript/pure-functions.md` |
-| Debouncing | `javascript/debouncing.md` |
-| Error handling | `javascript/error-handling.md` |
-
 | Closures and lexical scope | [View article](javascript/closures-and-lexical-scope.md) |
+| Promises | [View article](javascript/promises.md) |
+| Async/await | [View article](javascript/async-await.md) |
+| Event Loop | [View article](javascript/event-loop.md) |
+| Asynchronous Concurrency | [View article](javascript/asynchronous-concurrency.md) |
+| Map and Set | [View article](javascript/map-and-set.md) |
+| Array transformations | [View article](javascript/array-transformations.md) |
+| Immutability | [View article](javascript/immutability.md) |
+| Pure Functions | [View article](javascript/pure-functions.md) |
+| Debouncing | [View article](javascript/debouncing.md) |
+| Error Handling | [View article](javascript/error-handling.md) |
 
 ### 4.2 TypeScript
 
@@ -867,7 +865,7 @@ Developers and Discover.
 3. `tanstack-query/query-keys.md`
 4. `tanstack-query/caching-and-freshness.md`
 5. `tanstack-query/prefetching.md`
-6. `javascript/map-and-set.md`
+6. - [Map and Set](javascript/map-and-set.md)
 7. `tailwindcss/grid-layouts.md`
 8. `testing/boundary-value-analysis.md`
 
@@ -918,10 +916,10 @@ Discover.
 
 #### Relevant Handbook Articles
 
-1. `javascript/array-transformations.md`
-2. `javascript/map-and-set.md`
-3. `javascript/pure-functions.md`
-4. `javascript/immutability.md`
+1. [Array Transformations](javascript/array-transformations.md)
+2. [Map and Set](javascript/map-and-set.md)
+3. [Pure Functions](javascript/pure-functions.md)
+4. [Immutability](javascript/immutability.md)
 5. `react/derived-state.md`
 6. `react/memoization.md`
 7. `tailwindcss/grid-layouts.md`
@@ -1103,16 +1101,38 @@ but do not replace it.
 | Search Keyword | Primary Article |
 |---|---|
 | Closure, lexical environment, captured variable | `javascript/closures-and-lexical-scope.md` |
-| Promise, resolve, reject, then | `javascript/promises.md` |
-| Async function, await, try/catch | `javascript/async-await.md` |
-| Call stack, microtask, task queue | `javascript/event-loop.md` |
-| Promise.all, allSettled, concurrency | `javascript/asynchronous-concurrency.md` |
-| Map, Set, deduplication | `javascript/map-and-set.md` |
-| map, filter, reduce, flatMap, sort | `javascript/array-transformations.md` |
-| Mutation, spread, reference equality | `javascript/immutability.md` |
-| Side effects, deterministic calculation | `javascript/pure-functions.md` |
-| setTimeout, clearTimeout, debounce | `javascript/debouncing.md` |
-| throw, catch, custom Error | `javascript/error-handling.md` |
+| Promise, resolve, reject, then | [Promises](javascript/promises.md) |
+| Async, await, asynchronous function | [Async/Await](javascript/async-await.md) |
+| Event Loop, call stack, tasks, microtasks, scheduling | [Event Loop](javascript/event-loop.md) |
+| Sequential and concurrent execution | [Asynchronous Concurrency](javascript/asynchronous-concurrency.md) |
+| Promise.all, Promise.allSettled, Promise.race, Promise.any | [Asynchronous Concurrency](javascript/asynchronous-concurrency.md) |
+| Request waterfalls and dependent operations | [Asynchronous Concurrency](javascript/asynchronous-concurrency.md) |
+| Bounded concurrency and worker pools | [Asynchronous Concurrency](javascript/asynchronous-concurrency.md) |
+| Concurrent requests and partial failures | [Asynchronous Concurrency](javascript/asynchronous-concurrency.md) |
+| Race conditions and overlapping requests | [Asynchronous Concurrency](javascript/asynchronous-concurrency.md) |
+| Backpressure and concurrency limits | [Asynchronous Concurrency](javascript/asynchronous-concurrency.md) |
+| Map and Set collections | [Map and Set](javascript/map-and-set.md) |
+| Record deduplication | [Map and Set](javascript/map-and-set.md) |
+| Composite identifiers | [Map and Set](javascript/map-and-set.md) |
+| First-wins and last-wins deduplication | [Map and Set](javascript/map-and-set.md) |
+| Grouping and frequency counting | [Map and Set](javascript/map-and-set.md) |
+| Efficient identifier-based lookups | [Map and Set](javascript/map-and-set.md) |
+| Membership and selection tracking | [Map and Set](javascript/map-and-set.md) |
+| WeakMap and WeakSet | [Map and Set](javascript/map-and-set.md) |
+| Set union, intersection, and difference | [Map and Set](javascript/map-and-set.md) |
+| In-flight request deduplication | [Map and Set](javascript/map-and-set.md) |
+| Immutable collection updates | [Map and Set](javascript/map-and-set.md) |
+| Map and Set serialization | [Map and Set](javascript/map-and-set.md) |
+| map(), filter(), reduce(), flatMap(), sorting and aggregation | [Array Transformations](javascript/array-transformations.md) |
+| Immutability, mutation, shallow copy, deep copy, structural sharing, Immer | [Immutability](javascript/immutability.md) |
+| Pure functions, side effects, determinism, referential transparency, function composition, functional core | [Pure Functions](javascript/pure-functions.md) |
+| Debouncing, throttling, leading edge, trailing edge, maxWait, timer cancellation, search optimization | [Debouncing](javascript/debouncing.md) |
+| Error handling, throw, try, catch, finally | [Error Handling](javascript/error-handling.md) |
+| Custom Error classes, error cause, error propagation | [Error Handling](javascript/error-handling.md) |
+| HTTP failures, structured error responses | [Error Handling](javascript/error-handling.md) |
+| Retry classification, exponential backoff, jitter | [Error Handling](javascript/error-handling.md) |
+| React Error Boundaries, graceful degradation | [Error Handling](javascript/error-handling.md) |
+| Operational errors, programming errors, Result pattern | [Error Handling](javascript/error-handling.md) |
 
 ### TypeScript
 

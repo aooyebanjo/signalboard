@@ -536,16 +536,16 @@ Pending final verification.
 | Concept | Article | Priority |
 |---|---|---|
 | Closures and lexical scope | [View article](javascript/closures-and-lexical-scope.md) | Essential | Draft |
-| Promises | javascript/promises.md | Essential |
-| Async/await | javascript/async-await.md | Essential |
-| Event loop | javascript/event-loop.md | Essential |
-| Asynchronous concurrency | javascript/asynchronous-concurrency.md | Essential |
-| Map and Set | javascript/map-and-set.md | Essential |
-| Array transformations | javascript/array-transformations.md | Essential |
-| Immutability | javascript/immutability.md | Essential |
-| Pure functions | javascript/pure-functions.md | Essential |
-| Debouncing | javascript/debouncing.md | Essential |
-| Error handling | javascript/error-handling.md | Essential |
+| Promises | [View article](javascript/promises.md) | Essential | Draft |
+| Async/await | [View article](javascript/async-await.md) | Essential | Draft |
+| Event Loop | [View article](javascript/event-loop.md) | Essential | Draft |
+| Asynchronous Concurrency | [View article](javascript/asynchronous-concurrency.md) | Essential | Draft |
+| Map and Set | [View article](javascript/map-and-set.md) | Essential | Draft |
+| Array transformations | [View article](javascript/array-transformations.md) | Essential | Draft |
+| Immutability | [View article](javascript/immutability.md) | Essential | Draft |
+| Pure functions | [View article](javascript/pure-functions.md) | Essential | Draft |
+| Debouncing | [View article](javascript/debouncing.md) | Essential | Draft |
+| Error handling | [View article](javascript/error-handling.md) | Essential | Draft |
 
 ### Supporting Concepts
 

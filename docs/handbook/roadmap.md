@@ -6,11 +6,10 @@
 
 ## Current Focus
 
-- Completed milestone: K.3 — Engineering Pattern Index
-- Current milestone: K.4 — JavaScript Engineering Patterns
-- Latest article drafted: K.4.1 — Closures and Lexical Scope
-- Current sub-milestone: K.4.2 — Promises
-- Next milestone: K.5 — TypeScript Engineering Patterns
+- Latest completed drafting milestone: K.4 — JavaScript Engineering Patterns
+- Current milestone: K.5 — TypeScript Engineering Patterns
+- Current sub-milestone: K.5.1 — Generics
+- Next major milestone: K.6 — React Engineering Patterns
 
 ## Table of Contents
 
@@ -438,17 +437,17 @@ patterns applied throughout SignalBoard.
 
 ### Planned Articles
 
-- [ ] `closures-and-lexical-scope.md`
-- [ ] `promises.md`
-- [ ] `async-await.md`
-- [ ] `event-loop.md`
-- [ ] `asynchronous-concurrency.md`
-- [ ] `map-and-set.md`
-- [ ] `array-transformations.md`
-- [ ] `immutability.md`
-- [ ] `pure-functions.md`
-- [ ] `debouncing.md`
-- [ ] `error-handling.md`
+- [x] `closures-and-lexical-scope.md`
+- [x] `promises.md`
+- [x] `async-await.md`
+- [x] `event-loop.md`
+- [x] `asynchronous-concurrency.md`
+- [x] `map-and-set.md`
+- [x] `array-transformations.md`
+- [x] `immutability.md`
+- [x] `pure-functions.md`
+- [x] `debouncing.md`
+- [x] `error-handling.md`
 
 ### Proposed Learning Sequence
 

@@ -2310,13 +2310,13 @@ through the handbook.
 
 ### JavaScript
 
-- `promises.md`
-- `async-await.md`
-- `event-loop.md`
-- `asynchronous-concurrency.md`
-- `debouncing.md`
-- `immutability.md`
-- `pure-functions.md`
+- [Promises](promises.md)
+- [Async/Await](async-await.md)
+- [Event Loop](event-loop.md)
+- [Asynchronous Concurrency](asynchronous-concurrency.md)
+- [Debouncing](debouncing.md)
+- [Immutability](immutability.md)
+- [Pure Functions](pure-functions.md)`
 
 ### React
 
