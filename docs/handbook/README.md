@@ -246,13 +246,13 @@ Directory: `react/`
 
 | Topic | Planned article |
 |---|---|
-| Controlled components | `controlled-components.md` |
-| Derived state | `derived-state.md` |
-| Effect cleanup | `effect-cleanup.md` |
-| Stale closures | `stale-closures.md` |
-| Custom hooks | `custom-hooks.md` |
-| Memoization | `memoization.md` |
-| Component composition | `component-composition.md` |
+| Controlled components | [View Article](react/controlled-components.md) |
+| Derived state | [View Article](react/derived-state.md) |
+| Effect cleanup | [View Article](react/effect-cleanup.md) |
+| Stale closures | [View Article](react/stale-closures.md) |
+| Custom hooks | [View Article](react/custom-hooks.md) |
+| Memoization | [View Article](react/memoization.md) |
+| Component composition | [View Article](react/component-composition.md) |
 
 ### Next.js
 
