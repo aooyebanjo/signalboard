@@ -2989,9 +2989,9 @@ the handbook.
 
 ### React
 
-- `../react/effect-cleanup.md`
-- `../react/stale-closures.md`
-- `../react/custom-hooks.md`
+- [Effect Cleanup](../react/effect-cleanup.md)
+- [Stale Closures](../react/stale-closures.md)
+- [Custom Hooks](../react/custom-hooks.md)
 
 ### Next.js
 

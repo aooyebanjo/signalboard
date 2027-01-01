@@ -4485,9 +4485,12 @@ which operations fail or lose information.
 
 ### React
 
-- Derived State — planned: ../react/derived-state.md
-- Memoization — planned: ../react/memoization.md
-- Stale Closures — planned: ../react/stale-closures.md
+- [Controlled Components](../react/controlled-components.md)
+- [Derived State](../react/derived-state.md)
+- [Stale Closures](../react/stale-closures.md)
+- [Memoization](../react/memoization.md)
+- [Custom Hooks](../react/custom-hooks.md)
+- [Component Composition](../react/component-composition.md)
 
 ### TanStack Query
 

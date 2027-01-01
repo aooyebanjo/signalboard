@@ -612,13 +612,13 @@ hooks, rendering behavior, and reusable implementation patterns.
 
 ### Planned Articles
 
-- [ ] `controlled-components.md`
-- [ ] `derived-state.md`
-- [ ] `effect-cleanup.md`
-- [ ] `stale-closures.md`
-- [ ] `custom-hooks.md`
-- [ ] `memoization.md`
-- [ ] `component-composition.md`
+- [x] `controlled-components.md`
+- [x] `derived-state.md`
+- [x] `effect-cleanup.md`
+- [x] `stale-closures.md`
+- [x] `custom-hooks.md`
+- [x] `memoization.md`
+- [x] `component-composition.md`
 
 ### Proposed Learning Sequence
 

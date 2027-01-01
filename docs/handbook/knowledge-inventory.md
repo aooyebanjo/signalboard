@@ -612,13 +612,13 @@ appropriate primary articles.
 
 | Concept | Article | Priority |
 |---|---|---|
-| Controlled components | react/controlled-components.md | Essential |
-| Derived state | react/derived-state.md | Essential |
-| Effect cleanup | react/effect-cleanup.md | Essential |
-| Stale closures | react/stale-closures.md | Essential |
-| Custom hooks | react/custom-hooks.md | Essential |
-| Memoization | react/memoization.md | Essential |
-| Component composition | react/component-composition.md | Essential |
+| Controlled Components | [View article](react/controlled-components.md) | Essential | Draft |
+| Derived State | [View article](react/derived-state.md) | Essential | Draft |
+| Effect Cleanup | [View article](react/effect-cleanup.md) | Essential | Draft |
+| Stale Closures | [View article](react/stale-closures.md) | Essential | Draft |
+| Custom Hooks | [View article](react/custom-hooks.md) | Essential | Draft |
+| Memoization | [View article](react/memoization.md) | Essential | Draft |
+| Component Composition | [View article](react/component-composition.md) | Essential | Draft |
 
 ### Supporting Concepts
 

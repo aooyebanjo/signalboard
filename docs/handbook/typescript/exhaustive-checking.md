@@ -3524,6 +3524,13 @@ provides stronger type-safety guarantees.
 - [Unknown and Never](unknown-and-never.md)
 - [Compile-Time vs Runtime](compile-time-vs-runtime.md)
 
+### React
+
+- [Derived State](../react/derived-state.md)
+- [Custom Hooks](../react/custom-hooks.md)
+- [Memoization](../react/memoization.md)
+- [Component Composition](../react/component-composition.md)
+
 ---
 
 ## 45. Official Documentation

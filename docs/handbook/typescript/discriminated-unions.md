@@ -5517,10 +5517,11 @@ Keep the frontend domain model independent of the underlying relational database
 
 ### React
 
-- Controlled Components — `../react/controlled-components.md`
-- Derived State — `../react/derived-state.md`
-- Component Composition — `../react/component-composition.md`
-- Custom Hooks — `../react/custom-hooks.md`
+- [Controlled Components](../react/controlled-components.md)
+- [Derived State](../react/derived-state.md)
+- [Effect Cleanup](../react/effect-cleanup.md)
+- [Component Composition](../react/component-composition.md)
+- [Custom Hooks](../react/custom-hooks.md)
 
 ### TanStack Query
 

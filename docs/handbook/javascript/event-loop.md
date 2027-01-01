@@ -4831,11 +4831,11 @@ continuing through the handbook.
 
 ### React
 
-- `../react/stale-closures.md`
-- `../react/effect-cleanup.md`
-- `../react/controlled-components.md`
-- `../react/derived-state.md`
-- `../react/custom-hooks.md`
+- [Stale Closures](../react/stale-closures.md)
+- [Effect Cleanup](../react/effect-cleanup.md)
+- [Controlled Components](../react/controlled-components.md)
+- [Derived State](../react/derived-state.md)
+- [Custom Hooks](../react/custom-hooks.md)
 - `../react/memoization.md`
 
 ### Next.js

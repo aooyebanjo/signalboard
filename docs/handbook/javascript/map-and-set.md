@@ -6005,9 +6005,9 @@ continuing through the handbook.
 
 ### React
 
-- `../react/derived-state.md`
-- `../react/memoization.md`
-- `../react/custom-hooks.md`
+- [Derived State](../react/derived-state.md)
+- [Memoization](../react/memoization.md)
+- [Custom Hooks](../react/custom-hooks.md)
 
 ### TanStack Query
 

@@ -2652,6 +2652,12 @@ runtime guarantees of each implementation.
 - [Exhaustive Checking](exhaustive-checking.md)
 - [Compile-Time vs Runtime](compile-time-vs-runtime.md)
 
+### React
+
+- [Controlled Components](../react/controlled-components.md)
+- [Stale Closures](../react/stale-closures.md)
+- [Custom Hooks](../react/custom-hooks.md)
+
 ---
 
 ## 32. Official Documentation

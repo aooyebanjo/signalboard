@@ -5513,12 +5513,12 @@ for reliable persistence.
 
 ### React
 
-- Controlled Components — planned: `../react/controlled-components.md`
-- Derived State — planned: `../react/derived-state.md`
-- Effect Cleanup — planned: `../react/effect-cleanup.md`
-- Stale Closures — planned: `../react/stale-closures.md`
-- Custom Hooks — planned: `../react/custom-hooks.md`
-- Memoization — planned: `../react/memoization.md`
+- [Controlled Components](../react/controlled-components.md)
+- [Derived State](../react/derived-state.md)
+- [Effect Cleanup](../react/effect-cleanup.md)
+- [Stale Closures](../react/stale-closures.md)
+- [Custom Hooks](../react/custom-hooks.md)
+- [Memoization](../react/memoization.md)
 
 ### Next.js
 

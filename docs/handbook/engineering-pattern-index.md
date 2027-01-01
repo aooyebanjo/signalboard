@@ -1365,13 +1365,408 @@ but do not replace it.
 
 | Search Keyword | Primary Article |
 |---|---|
-| value, onChange, controlled input | `react/controlled-components.md` |
-| Derived value, redundant state | `react/derived-state.md` |
-| useEffect, cleanup, event listener | `react/effect-cleanup.md` |
-| Stale closure, captured state | `react/stale-closures.md` |
-| Reusable hooks, stateful logic | `react/custom-hooks.md` |
-| useMemo, useCallback, React.memo | `react/memoization.md` |
-| children, props, component identity | `react/component-composition.md` |
+| Controlled components, uncontrolled components | [Controlled Components](react/controlled-components.md) |
+| Partially controlled components | [Controlled Components](react/controlled-components.md) |
+| Single source of truth | [Controlled Components](react/controlled-components.md) |
+| State ownership, state colocation | [Controlled Components](react/controlled-components.md) |
+| Unidirectional data flow, parent-child communication | [Controlled Components](react/controlled-components.md) |
+| Lifting state up | [Controlled Components](react/controlled-components.md) |
+| Read-only props, prop mutation | [Controlled Components](react/controlled-components.md) |
+| Controlled text inputs, controlled textareas | [Controlled Components](react/controlled-components.md) |
+| Controlled checkboxes, controlled radio buttons | [Controlled Components](react/controlled-components.md) |
+| Controlled select elements | [Controlled Components](react/controlled-components.md) |
+| Controlled number inputs, numeric conversion | [Controlled Components](react/controlled-components.md) |
+| Uncontrolled file inputs | [Controlled Components](react/controlled-components.md) |
+| value vs defaultValue | [Controlled Components](react/controlled-components.md) |
+| checked vs defaultChecked | [Controlled Components](react/controlled-components.md) |
+| Controlled components and React rendering | [Controlled Components](react/controlled-components.md) |
+| State snapshots, state setter behavior | [Controlled Components](react/controlled-components.md) |
+| Functional state updates | [Controlled Components](react/controlled-components.md) |
+| Immutable controlled state updates | [Controlled Components](react/controlled-components.md) |
+| Reusable controlled component APIs | [Controlled Components](react/controlled-components.md) |
+| Event callbacks vs value callbacks | [Controlled Components](react/controlled-components.md) |
+| Generic controlled components | [Controlled Components](react/controlled-components.md) |
+| Controlled and uncontrolled component prop contracts | [Controlled Components](react/controlled-components.md) |
+| Controlled-to-uncontrolled ownership switching | [Controlled Components](react/controlled-components.md) |
+| Controlled component reset strategies | [Controlled Components](react/controlled-components.md) |
+| Component identity, keys and state resetting | [Controlled Components](react/controlled-components.md) |
+| Draft state vs committed state | [Controlled Components](react/controlled-components.md) |
+| Controlled search and TanStack Query | [Controlled Components](react/controlled-components.md) |
+| Controlled pagination, Previous and Next navigation | [Controlled Components](react/controlled-components.md) |
+| Coordinating search and pagination | [Controlled Components](react/controlled-components.md) |
+| Controlled filters, generic filter updates | [Controlled Components](react/controlled-components.md) |
+| Controlled tabs, controlled dialogs | [Controlled Components](react/controlled-components.md) |
+| URL-controlled navigation state | [Controlled Components](react/controlled-components.md) |
+| Controlled input runtime validation, Zod | [Controlled Components](react/controlled-components.md) |
+| Controlled components and Next.js client boundaries | [Controlled Components](react/controlled-components.md) |
+| Controlled input rendering performance | [Controlled Components](react/controlled-components.md) |
+| Debouncing controlled search operations | [Controlled Components](react/controlled-components.md) |
+| Debouncing vs useDeferredValue | [Controlled Components](react/controlled-components.md) |
+| Controlled components and form libraries | [Controlled Components](react/controlled-components.md) |
+| Accessible controlled components | [Controlled Components](react/controlled-components.md) |
+| Controlled component conditional styling | [Controlled Components](react/controlled-components.md) |
+| Duplicating controlled props in local state | [Controlled Components](react/controlled-components.md) |
+| Unnecessary state synchronization effects | [Controlled Components](react/controlled-components.md) |
+| Refs vs reactive state | [Controlled Components](react/controlled-components.md) |
+| Local state vs global state ownership | [Controlled Components](react/controlled-components.md) |
+| Debugging controlled component data flow | [Controlled Components](react/controlled-components.md) |
+| Testing controlled component callback contracts | [Controlled Components](react/controlled-components.md) |
+| Testing parent-controlled state | [Controlled Components](react/controlled-components.md) |
+| Uncontrolled forms and FormData | [Controlled Components](react/controlled-components.md) |
+| Choosing controlled vs uncontrolled components | [Controlled Components](react/controlled-components.md) |
+| Derived state, source state | [Derived State](react/derived-state.md) |
+| Stored values vs calculated values | [Derived State](react/derived-state.md) |
+| Redundant state, duplicated state | [Derived State](react/derived-state.md) |
+| Calculating values during rendering | [Derived State](react/derived-state.md) |
+| Derived values and render snapshots | [Derived State](react/derived-state.md) |
+| Pure derived calculations | [Derived State](react/derived-state.md) |
+| Immutability in derived calculations | [Derived State](react/derived-state.md) |
+| Unnecessary synchronization effects | [Derived State](react/derived-state.md) |
+| Additional renders caused by redundant state | [Derived State](react/derived-state.md) |
+| Derived calculations vs external synchronization | [Derived State](react/derived-state.md) |
+| Event handlers vs synchronization effects | [Derived State](react/derived-state.md) |
+| Derived boolean values | [Derived State](react/derived-state.md) |
+| Derived filtered collections | [Derived State](react/derived-state.md) |
+| Derived sorted collections | [Derived State](react/derived-state.md) |
+| Composing derived transformations | [Derived State](react/derived-state.md) |
+| Derived aggregations, calculated metrics | [Derived State](react/derived-state.md) |
+| Derived form validation | [Derived State](react/derived-state.md) |
+| Derived Zod validation results | [Derived State](react/derived-state.md) |
+| Derived presentation values | [Derived State](react/derived-state.md) |
+| Derived conditional Tailwind styling | [Derived State](react/derived-state.md) |
+| Selected entity IDs vs duplicated objects | [Derived State](react/derived-state.md) |
+| State normalization | [Derived State](react/derived-state.md) |
+| Derived lookup Maps and Sets | [Derived State](react/derived-state.md) |
+| Missing selected entities | [Derived State](react/derived-state.md) |
+| Derived state vs independent state | [Derived State](react/derived-state.md) |
+| Draft state vs committed state | [Derived State](react/derived-state.md) |
+| Historical application state | [Derived State](react/derived-state.md) |
+| Interaction state vs derived validation | [Derived State](react/derived-state.md) |
+| Time-dependent derived values | [Derived State](react/derived-state.md) |
+| Debounced values vs synchronous derived values | [Derived State](react/derived-state.md) |
+| State initialized from props | [Derived State](react/derived-state.md) |
+| useMemo vs useState | [Derived State](react/derived-state.md) |
+| Memoizing expensive derived calculations | [Derived State](react/derived-state.md) |
+| Derived reference identity | [Derived State](react/derived-state.md) |
+| Incorrect useMemo dependencies | [Derived State](react/derived-state.md) |
+| Unstable memoization dependencies | [Derived State](react/derived-state.md) |
+| Memoization and source mutation | [Derived State](react/derived-state.md) |
+| Derived pagination availability | [Derived State](react/derived-state.md) |
+| Derived repository summaries | [Derived State](react/derived-state.md) |
+| Flattening infinite query pages | [Derived State](react/derived-state.md) |
+| Derived query loading indicators | [Derived State](react/derived-state.md) |
+| Derived data scope, paginated dataset limitations | [Derived State](react/derived-state.md) |
+| Avoiding duplicated server state | [Derived State](react/derived-state.md) |
+| TanStack Query select transformations | [Derived State](react/derived-state.md) |
+| Query select vs component-level derivation | [Derived State](react/derived-state.md) |
+| Stable empty collection references | [Derived State](react/derived-state.md) |
+| Derived values in query keys | [Derived State](react/derived-state.md) |
+| Server-side vs client-side derived values | [Derived State](react/derived-state.md) |
+| Contradictory state, derived status flags | [Derived State](react/derived-state.md) |
+| Derived values with reducers | [Derived State](react/derived-state.md) |
+| Selectors, generic selectors | [Derived State](react/derived-state.md) |
+| Debugging derived state | [Derived State](react/derived-state.md) |
+| Testing pure derived calculations | [Derived State](react/derived-state.md) |
+| Testing derived collection immutability | [Derived State](react/derived-state.md) |
+| Computational complexity of derived values | [Derived State](react/derived-state.md) |
+| Choosing between state, effects and calculations | [Derived State](react/derived-state.md) |
+| Effect cleanup, effect lifecycle | [Effect Cleanup](react/effect-cleanup.md) |
+| Effect setup and cleanup symmetry | [Effect Cleanup](react/effect-cleanup.md) |
+| Rendering vs external synchronization | [Effect Cleanup](react/effect-cleanup.md) |
+| Determining whether cleanup is necessary | [Effect Cleanup](react/effect-cleanup.md) |
+| Cleanup on dependency changes | [Effect Cleanup](react/effect-cleanup.md) |
+| Cleanup on component unmounting | [Effect Cleanup](react/effect-cleanup.md) |
+| Effect lifecycle vs component lifecycle | [Effect Cleanup](react/effect-cleanup.md) |
+| Effect dependency arrays | [Effect Cleanup](react/effect-cleanup.md) |
+| Object.is dependency comparison | [Effect Cleanup](react/effect-cleanup.md) |
+| Unstable effect dependencies | [Effect Cleanup](react/effect-cleanup.md) |
+| Missing effect dependencies | [Effect Cleanup](react/effect-cleanup.md) |
+| Cleanup functions as closures | [Effect Cleanup](react/effect-cleanup.md) |
+| Independent effect execution environments | [Effect Cleanup](react/effect-cleanup.md) |
+| Captured variable bindings | [Effect Cleanup](react/effect-cleanup.md) |
+| Effect closures and render snapshots | [Effect Cleanup](react/effect-cleanup.md) |
+| Effect-specific resource ownership | [Effect Cleanup](react/effect-cleanup.md) |
+| Event listener cleanup | [Effect Cleanup](react/effect-cleanup.md) |
+| Event listener callback identity | [Effect Cleanup](react/effect-cleanup.md) |
+| AbortSignal event listener cleanup | [Effect Cleanup](react/effect-cleanup.md) |
+| External subscription cleanup | [Effect Cleanup](react/effect-cleanup.md) |
+| WebSocket connection cleanup | [Effect Cleanup](react/effect-cleanup.md) |
+| IntersectionObserver cleanup | [Effect Cleanup](react/effect-cleanup.md) |
+| External store subscription lifecycle | [Effect Cleanup](react/effect-cleanup.md) |
+| Timeout cleanup, clearTimeout | [Effect Cleanup](react/effect-cleanup.md) |
+| Interval cleanup, clearInterval | [Effect Cleanup](react/effect-cleanup.md) |
+| Functional state updates in timers | [Effect Cleanup](react/effect-cleanup.md) |
+| Debouncing with effect cleanup | [Effect Cleanup](react/effect-cleanup.md) |
+| TypeScript timer identifier types | [Effect Cleanup](react/effect-cleanup.md) |
+| Asynchronous request race conditions | [Effect Cleanup](react/effect-cleanup.md) |
+| Ignore flags, obsolete result protection | [Effect Cleanup](react/effect-cleanup.md) |
+| Async effect callback limitations | [Effect Cleanup](react/effect-cleanup.md) |
+| Asynchronous cleanup limitations | [Effect Cleanup](react/effect-cleanup.md) |
+| AbortController, AbortSignal | [Effect Cleanup](react/effect-cleanup.md) |
+| Fetch request cancellation | [Effect Cleanup](react/effect-cleanup.md) |
+| Cancellation vs application errors | [Effect Cleanup](react/effect-cleanup.md) |
+| AbortError and cancellation reasons | [Effect Cleanup](react/effect-cleanup.md) |
+| Single-use cancellation signals | [Effect Cleanup](react/effect-cleanup.md) |
+| Shared cancellation signals | [Effect Cleanup](react/effect-cleanup.md) |
+| Promise.all cancellation limitations | [Effect Cleanup](react/effect-cleanup.md) |
+| Cooperative asynchronous cancellation | [Effect Cleanup](react/effect-cleanup.md) |
+| Cancellable promises and delays | [Effect Cleanup](react/effect-cleanup.md) |
+| AbortSignal.throwIfAborted | [Effect Cleanup](react/effect-cleanup.md) |
+| AbortSignal.timeout, AbortSignal.any | [Effect Cleanup](react/effect-cleanup.md) |
+| Ignore flags vs AbortController | [Effect Cleanup](react/effect-cleanup.md) |
+| Effect cleanup and the event loop | [Effect Cleanup](react/effect-cleanup.md) |
+| Cancellation vs synchronous thread interruption | [Effect Cleanup](react/effect-cleanup.md) |
+| Protecting asynchronous success, error and finally updates | [Effect Cleanup](react/effect-cleanup.md) |
+| Shared ref cancellation flag problems | [Effect Cleanup](react/effect-cleanup.md) |
+| Request identifiers, latest request wins | [Effect Cleanup](react/effect-cleanup.md) |
+| React Strict Mode effect checks | [Effect Cleanup](react/effect-cleanup.md) |
+| Repeatable synchronization lifecycles | [Effect Cleanup](react/effect-cleanup.md) |
+| Strict Mode duplicate development requests | [Effect Cleanup](react/effect-cleanup.md) |
+| Event-driven mutations vs effects | [Effect Cleanup](react/effect-cleanup.md) |
+| Memory leaks, resource leaks | [Effect Cleanup](react/effect-cleanup.md) |
+| Cleanup and garbage collection | [Effect Cleanup](react/effect-cleanup.md) |
+| TanStack Query cancellation | [Effect Cleanup](react/effect-cleanup.md) |
+| Forwarding query AbortSignal | [Effect Cleanup](react/effect-cleanup.md) |
+| Unused query cancellation behavior | [Effect Cleanup](react/effect-cleanup.md) |
+| Query keys and request identity | [Effect Cleanup](react/effect-cleanup.md) |
+| Manual query cancellation | [Effect Cleanup](react/effect-cleanup.md) |
+| Paginated query cancellation | [Effect Cleanup](react/effect-cleanup.md) |
+| Infinite query cancellation | [Effect Cleanup](react/effect-cleanup.md) |
+| Infinite scroll observer lifecycle | [Effect Cleanup](react/effect-cleanup.md) |
+| Debounced TanStack Query searches | [Effect Cleanup](react/effect-cleanup.md) |
+| Shared query cancellation considerations | [Effect Cleanup](react/effect-cleanup.md) |
+| Next.js client-side effect boundaries | [Effect Cleanup](react/effect-cleanup.md) |
+| Client cancellation vs server cancellation | [Effect Cleanup](react/effect-cleanup.md) |
+| Discriminated union request lifecycle | [Effect Cleanup](react/effect-cleanup.md) |
+| Cleanup vs application state transitions | [Effect Cleanup](react/effect-cleanup.md) |
+| Cleanup vs business rollback | [Effect Cleanup](react/effect-cleanup.md) |
+| Debugging effect setup and cleanup | [Effect Cleanup](react/effect-cleanup.md) |
+| Debugging asynchronous request lifecycles | [Effect Cleanup](react/effect-cleanup.md) |
+| Testing independent closure environments | [Effect Cleanup](react/effect-cleanup.md) |
+| Testing AbortController cancellation | [Effect Cleanup](react/effect-cleanup.md) |
+| Testing timer cleanup with fake timers | [Effect Cleanup](react/effect-cleanup.md) |
+| Testing dependency-driven cleanup | [Effect Cleanup](react/effect-cleanup.md) |
+| Deferred promises, testing race conditions | [Effect Cleanup](react/effect-cleanup.md) |
+| Testing Strict Mode lifecycle invariants | [Effect Cleanup](react/effect-cleanup.md) |
+| Stale Closures in React | [Stale Closures](react/stale-closures.md) |
+| React Render-Specific Lexical Environments | [Stale Closures](react/stale-closures.md) |
+| React State Snapshots and Closures | [Stale Closures](react/stale-closures.md) |
+| Captured Bindings vs Captured Values | [Stale Closures](react/stale-closures.md) |
+| Intentional Render Snapshot Behavior | [Stale Closures](react/stale-closures.md) |
+| Stale Closures in Event Handlers | [Stale Closures](react/stale-closures.md) |
+| Stale Closures in useEffect | [Stale Closures](react/stale-closures.md) |
+| Missing Effect Dependencies | [Stale Closures](react/stale-closures.md) |
+| Stale Closures in setInterval | [Stale Closures](react/stale-closures.md) |
+| Stale Closures in setTimeout | [Stale Closures](react/stale-closures.md) |
+| Functional State Updates | [Stale Closures](react/stale-closures.md) |
+| Functional Updates and State Batching | [Stale Closures](react/stale-closures.md) |
+| Limitations of Functional State Updates | [Stale Closures](react/stale-closures.md) |
+| Stale Closures in useCallback | [Stale Closures](react/stale-closures.md) |
+| Stale Memoized Values in useMemo | [Stale Closures](react/stale-closures.md) |
+| Removing Callback Dependencies with Updater Functions | [Stale Closures](react/stale-closures.md) |
+| Stale Closures in Event Listeners | [Stale Closures](react/stale-closures.md) |
+| Persistent Ref Objects and Mutable Bindings | [Stale Closures](react/stale-closures.md) |
+| Accessing Latest Committed Values with Refs | [Stale Closures](react/stale-closures.md) |
+| State vs Ref | [Stale Closures](react/stale-closures.md) |
+| Reactive vs Non-Reactive Effect Logic | [Stale Closures](react/stale-closures.md) |
+| useEffectEvent | [Stale Closures](react/stale-closures.md) |
+| Separating Effect Events from Synchronization | [Stale Closures](react/stale-closures.md) |
+| Stale Closures in Asynchronous Operations | [Stale Closures](react/stale-closures.md) |
+| Closure Behavior Across Await | [Stale Closures](react/stale-closures.md) |
+| Stale Closures vs Race Conditions | [Stale Closures](react/stale-closures.md) |
+| Effect Cleanup and Independent Lexical Bindings | [Stale Closures](react/stale-closures.md) |
+| AbortController vs Stale Closures | [Stale Closures](react/stale-closures.md) |
+| Stale Closures in Debounced Functions | [Stale Closures](react/stale-closures.md) |
+| Stale Closures in Custom Hooks | [Stale Closures](react/stale-closures.md) |
+| Explicit Parameters vs Closure Dependencies | [Stale Closures](react/stale-closures.md) |
+| Functional State Updates in Pagination | [Stale Closures](react/stale-closures.md) |
+| Immutable Bookmark State Updates | [Stale Closures](react/stale-closures.md) |
+| Memoized Prefetch Callbacks | [Stale Closures](react/stale-closures.md) |
+| TanStack Query Key Dependencies | [Stale Closures](react/stale-closures.md) |
+| Query Function Context and Explicit Parameters | [Stale Closures](react/stale-closures.md) |
+| Stale Closures vs Stale Cached Data | [Stale Closures](react/stale-closures.md) |
+| Strict Mode and Stale Closures | [Stale Closures](react/stale-closures.md) |
+| React Hooks exhaustive-deps Rule | [Stale Closures](react/stale-closures.md) |
+| Debugging Captured Values | [Stale Closures](react/stale-closures.md) |
+| Testing Stale Closures with Fake Timers | [Stale Closures](react/stale-closures.md) |
+| Testing Updated Props and Effect Synchronization | [Stale Closures](react/stale-closures.md) |
+| Stale Closure Performance Considerations | [Stale Closures](react/stale-closures.md) |
+| Stale Closure Engineering Decision Guide | [Stale Closures](react/stale-closures.md) |
+| Custom Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Reusable Stateful Logic | [Custom Hooks](react/custom-hooks.md) |
+| Shared Logic vs Shared State | [Custom Hooks](react/custom-hooks.md) |
+| Custom Hook Execution and Rendering | [Custom Hooks](react/custom-hooks.md) |
+| Hook Call Ordering | [Custom Hooks](react/custom-hooks.md) |
+| Rules of Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Conditional Behavior Inside Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Custom Hook Naming Conventions | [Custom Hooks](react/custom-hooks.md) |
+| Custom Hooks vs Utility Functions | [Custom Hooks](react/custom-hooks.md) |
+| Custom Hook API Design | [Custom Hooks](react/custom-hooks.md) |
+| Object vs Tuple Return Values | [Custom Hooks](react/custom-hooks.md) |
+| Explicit Hook Return Types | [Custom Hooks](react/custom-hooks.md) |
+| Initial Values vs Reactive Inputs | [Custom Hooks](react/custom-hooks.md) |
+| Generic Custom Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Generic Constraints in Custom Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Lazy State Initialization | [Custom Hooks](react/custom-hooks.md) |
+| Derived State Inside Custom Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Effect Cleanup Inside Custom Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Generic Event Listener Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Stable Event Subscriptions | [Custom Hooks](react/custom-hooks.md) |
+| Effect Events Inside Custom Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Stale Closures Inside Custom Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Functional State Updates Inside Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Generic useDebouncedValue Hook | [Custom Hooks](react/custom-hooks.md) |
+| Debounced Values vs Debounced Callbacks | [Custom Hooks](react/custom-hooks.md) |
+| Reusable Pagination Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Local Pagination vs Server Pagination Metadata | [Custom Hooks](react/custom-hooks.md) |
+| Custom Hook Composition | [Custom Hooks](react/custom-hooks.md) |
+| Coordinated State Updates | [Custom Hooks](react/custom-hooks.md) |
+| useReducer Inside Custom Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Discriminated Union Request States | [Custom Hooks](react/custom-hooks.md) |
+| Generic Asynchronous Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Function Identity as a Hook Dependency | [Custom Hooks](react/custom-hooks.md) |
+| TanStack Query Custom Hooks | [Custom Hooks](react/custom-hooks.md) |
+| API Fetcher and Hook Separation | [Custom Hooks](react/custom-hooks.md) |
+| Query Key Factories | [Custom Hooks](react/custom-hooks.md) |
+| Query Options Factories | [Custom Hooks](react/custom-hooks.md) |
+| Developer Repository Query Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Infinite Query Custom Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Reusable Prefetching Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Shared Query Cache State | [Custom Hooks](react/custom-hooks.md) |
+| Custom Context Hooks | [Custom Hooks](react/custom-hooks.md) |
+| useSyncExternalStore | [Custom Hooks](react/custom-hooks.md) |
+| Custom Hooks and Next.js Boundaries | [Custom Hooks](react/custom-hooks.md) |
+| Server-Only Modules and Client Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Custom Hook Organization | [Custom Hooks](react/custom-hooks.md) |
+| Stable Callback Identity in Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Returned Object Referential Equality | [Custom Hooks](react/custom-hooks.md) |
+| Custom Hooks vs Rendering Boundaries | [Custom Hooks](react/custom-hooks.md) |
+| Custom Hooks vs Components | [Custom Hooks](react/custom-hooks.md) |
+| Premature Hook Abstraction | [Custom Hooks](react/custom-hooks.md) |
+| Lifecycle Wrapper Hook Anti-Patterns | [Custom Hooks](react/custom-hooks.md) |
+| Testing Hooks with renderHook | [Custom Hooks](react/custom-hooks.md) |
+| Testing Hooks with act | [Custom Hooks](react/custom-hooks.md) |
+| Testing Independent Hook State | [Custom Hooks](react/custom-hooks.md) |
+| Testing Hooks with Fake Timers | [Custom Hooks](react/custom-hooks.md) |
+| Testing TanStack Query Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Generic Hook Type Testing | [Custom Hooks](react/custom-hooks.md) |
+| Debugging Custom Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Hook Execution vs Network Requests | [Custom Hooks](react/custom-hooks.md) |
+| Strict Mode and Custom Hooks | [Custom Hooks](react/custom-hooks.md) |
+| Custom Hook Performance Considerations | [Custom Hooks](react/custom-hooks.md) |
+| Memoization Fundamentals | [Memoization](react/memoization.md) |
+| JavaScript Memoization and Caching | [Memoization](react/memoization.md) |
+| React Rendering and Reconciliation | [Memoization](react/memoization.md) |
+| Referential Equality | [Memoization](react/memoization.md) |
+| Object.is Dependency Comparison | [Memoization](react/memoization.md) |
+| Object and Function Reference Stability | [Memoization](react/memoization.md) |
+| useMemo | [Memoization](react/memoization.md) |
+| useCallback | [Memoization](react/memoization.md) |
+| React.memo | [Memoization](react/memoization.md) |
+| useMemo vs useCallback | [Memoization](react/memoization.md) |
+| Memoized Component Rendering | [Memoization](react/memoization.md) |
+| Combining React.memo and useCallback | [Memoization](react/memoization.md) |
+| Combining React.memo and useMemo | [Memoization](react/memoization.md) |
+| Memoization and Derived State | [Memoization](react/memoization.md) |
+| Memoization and Dependency Arrays | [Memoization](react/memoization.md) |
+| Memoization and Stale Closures | [Memoization](react/memoization.md) |
+| Functional Updates and Stable Callbacks | [Memoization](react/memoization.md) |
+| Unstable Object Dependencies | [Memoization](react/memoization.md) |
+| Memoization and Immutability | [Memoization](react/memoization.md) |
+| Memoization and Pure Functions | [Memoization](react/memoization.md) |
+| Memoization and Effects | [Memoization](react/memoization.md) |
+| Memoization in Custom Hooks | [Memoization](react/memoization.md) |
+| Memoized Context Provider Values | [Memoization](react/memoization.md) |
+| Custom Prop Comparison Functions | [Memoization](react/memoization.md) |
+| Custom Comparators and Stale Closures | [Memoization](react/memoization.md) |
+| Memoization vs Debouncing | [Memoization](react/memoization.md) |
+| Memoization vs Throttling | [Memoization](react/memoization.md) |
+| Memoization vs Server-State Caching | [Memoization](react/memoization.md) |
+| TanStack Query Structural Sharing | [Memoization](react/memoization.md) |
+| TanStack Query Select Transformations | [Memoization](react/memoization.md) |
+| React Cache vs useMemo | [Memoization](react/memoization.md) |
+| Server and Client Memoization Boundaries | [Memoization](react/memoization.md) |
+| React Compiler and Automatic Memoization | [Memoization](react/memoization.md) |
+| Strict Mode and Memoization | [Memoization](react/memoization.md) |
+| Memoization Overhead | [Memoization](react/memoization.md) |
+| Memoization and Time Complexity | [Memoization](react/memoization.md) |
+| Memoization Anti-Patterns | [Memoization](react/memoization.md) |
+| Debugging Memoization | [Memoization](react/memoization.md) |
+| React Profiler and Performance Measurement | [Memoization](react/memoization.md) |
+| Testing Memoized Calculations | [Memoization](react/memoization.md) |
+| Memoization Engineering Decision Guide | [Memoization](react/memoization.md) |
+| Component Composition Fundamentals | [Component Composition](react/component-composition.md) |
+| Composition vs Inheritance | [Component Composition](react/component-composition.md) |
+| Component Responsibilities | [Component Composition](react/component-composition.md) |
+| Separation of Concerns | [Component Composition](react/component-composition.md) |
+| Children Prop | [Component Composition](react/component-composition.md) |
+| Component Containment | [Component Composition](react/component-composition.md) |
+| Specialization Through Composition | [Component Composition](react/component-composition.md) |
+| Named Slots | [Component Composition](react/component-composition.md) |
+| Optional Component Slots | [Component Composition](react/component-composition.md) |
+| Passing Elements vs Component Types | [Component Composition](react/component-composition.md) |
+| ReactNode vs ReactElement | [Component Composition](react/component-composition.md) |
+| ComponentType vs ElementType | [Component Composition](react/component-composition.md) |
+| PropsWithChildren | [Component Composition](react/component-composition.md) |
+| Component API Design | [Component Composition](react/component-composition.md) |
+| Configuration vs Composition | [Component Composition](react/component-composition.md) |
+| Boolean Prop Explosion | [Component Composition](react/component-composition.md) |
+| Discriminated Union Component Props | [Component Composition](react/component-composition.md) |
+| Render Props | [Component Composition](react/component-composition.md) |
+| Function-as-Children Pattern | [Component Composition](react/component-composition.md) |
+| Render Props vs Custom Hooks | [Component Composition](react/component-composition.md) |
+| Headless Components | [Component Composition](react/component-composition.md) |
+| Compound Components | [Component Composition](react/component-composition.md) |
+| Compound Component Context | [Component Composition](react/component-composition.md) |
+| Controlled Compound Components | [Component Composition](react/component-composition.md) |
+| Uncontrolled Compound Components | [Component Composition](react/component-composition.md) |
+| State Ownership | [Component Composition](react/component-composition.md) |
+| Lifting State Up | [Component Composition](react/component-composition.md) |
+| State Colocation | [Component Composition](react/component-composition.md) |
+| Composition and Derived State | [Component Composition](react/component-composition.md) |
+| Prop Drilling | [Component Composition](react/component-composition.md) |
+| Reducing Prop Drilling Through Composition | [Component Composition](react/component-composition.md) |
+| Context and Composition | [Component Composition](react/component-composition.md) |
+| Provider Composition | [Component Composition](react/component-composition.md) |
+| Composition and Custom Hooks | [Component Composition](react/component-composition.md) |
+| Container and Presentation Components | [Component Composition](react/component-composition.md) |
+| Higher-Order Components | [Component Composition](react/component-composition.md) |
+| Component Identity | [Component Composition](react/component-composition.md) |
+| State Preservation and Resetting | [Component Composition](react/component-composition.md) |
+| Nested Component Definition Anti-Pattern | [Component Composition](react/component-composition.md) |
+| Keys and Intentional State Reset | [Component Composition](react/component-composition.md) |
+| Composition and Effect Cleanup | [Component Composition](react/component-composition.md) |
+| Hiding vs Unmounting Components | [Component Composition](react/component-composition.md) |
+| Composition Before Memoization | [Component Composition](react/component-composition.md) |
+| React Element Referential Equality | [Component Composition](react/component-composition.md) |
+| Composition and React.memo | [Component Composition](react/component-composition.md) |
+| Server and Client Component Composition | [Component Composition](react/component-composition.md) |
+| Server-Only Import Boundaries | [Component Composition](react/component-composition.md) |
+| Module Graph vs Rendered Component Tree | [Component Composition](react/component-composition.md) |
+| Server-Rendered Children | [Component Composition](react/component-composition.md) |
+| Server-Rendered Named Slots | [Component Composition](react/component-composition.md) |
+| Server Content vs Component Functions | [Component Composition](react/component-composition.md) |
+| Server and Client Prop Serialization | [Component Composition](react/component-composition.md) |
+| Client State and Server Component Execution | [Component Composition](react/component-composition.md) |
+| Keeping Client Boundaries Small | [Component Composition](react/component-composition.md) |
+| Next.js Context Provider Composition | [Component Composition](react/component-composition.md) |
+| Reusable Pagination Components | [Component Composition](react/component-composition.md) |
+| Generic Collection Components | [Component Composition](react/component-composition.md) |
+| Loading Error and Empty State Composition | [Component Composition](react/component-composition.md) |
+| Suspense Composition | [Component Composition](react/component-composition.md) |
+| Error Boundary Composition | [Component Composition](react/component-composition.md) |
+| Accessible Component Composition | [Component Composition](react/component-composition.md) |
+| Native Element Prop Forwarding | [Component Composition](react/component-composition.md) |
+| Ref Forwarding | [Component Composition](react/component-composition.md) |
+| Polymorphic Components | [Component Composition](react/component-composition.md) |
+| Component Dependency Inversion | [Component Composition](react/component-composition.md) |
+| Component Composition Anti-Patterns | [Component Composition](react/component-composition.md) |
+| Debugging Component Composition | [Component Composition](react/component-composition.md) |
+| Testing Component Contracts | [Component Composition](react/component-composition.md) |
+| Testing Compound Components | [Component Composition](react/component-composition.md) |
+| Testing Server and Client Boundaries | [Component Composition](react/component-composition.md) |
+| Component Composition Performance | [Component Composition](react/component-composition.md) |
+| Component Architecture Decision Guide | [Component Composition](react/component-composition.md) |
 
 ### Next.js
 

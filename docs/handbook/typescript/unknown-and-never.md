@@ -3372,6 +3372,14 @@ missing type information.
 - [Exhaustive Checking](exhaustive-checking.md)
 - [Compile-Time vs Runtime](compile-time-vs-runtime.md)
 
+### React
+
+- [Controlled Components](../react/controlled-components.md)
+- [Effect Cleanup](../react/effect-cleanup.md)
+- [Stale Closures](../react/stale-closures.md)
+- [Custom Hooks](../react/custom-hooks.md)
+- [Component Composition](../react/component-composition.md)
+
 ---
 
 ## 42. Official Documentation

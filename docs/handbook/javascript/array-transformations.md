@@ -2946,8 +2946,12 @@ Requirements:
 
 ### React
 
-- Derived State — planned: ../react/derived-state.md
-- Memoization — planned: ../react/memoization.md
+- [Controlled Components](../react/controlled-components.md)
+- [Derived State](../react/derived-state.md)
+- [Stale Closures](../react/stale-closures.md)
+- [Custom Hooks](../react/custom-hooks.md)
+- [Memoization](../react/memoization.md)
+- [Component Composition](../react/component-composition.md)
 
 ### TanStack Query
 

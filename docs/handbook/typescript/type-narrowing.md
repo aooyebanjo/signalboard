@@ -5606,12 +5606,12 @@ Keep type identification separate from statistical validity rules.
 
 ### React
 
-- Controlled Components — `../react/controlled-components.md`
-- Derived State — `../react/derived-state.md`
-- Effect Cleanup — `../react/effect-cleanup.md`
-- Stale Closures — `../react/stale-closures.md`
-- Custom Hooks — `../react/custom-hooks.md`
-- Component Composition — `../react/component-composition.md`
+- [Controlled Components](../react/controlled-components.md)
+- [Derived State](../react/derived-state.md)
+- [Effect Cleanup](../react/effect-cleanup.md)
+- [Stale Closures](../react/stale-closures.md)
+- [Custom Hooks](../react/custom-hooks.md)
+- [Component Composition](../react/component-composition.md)
 
 ### Next.js
 

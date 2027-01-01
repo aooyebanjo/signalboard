@@ -6478,10 +6478,11 @@ the existing behavior is understood.
 
 ### React
 
-- Controlled Components — planned: `../react/controlled-components.md`
-- Effect Cleanup — planned: `../react/effect-cleanup.md`
-- Custom Hooks — planned: `../react/custom-hooks.md`
-- Component Composition — planned: `../react/component-composition.md`
+- [Controlled Components](../react/controlled-components.md)
+- [Effect Cleanup](../react/effect-cleanup.md)
+- [Stale Closures](../react/stale-closures.md)
+- [Custom Hooks](../react/custom-hooks.md)
+- [Component Composition](../react/component-composition.md)
 
 ### Next.js
 

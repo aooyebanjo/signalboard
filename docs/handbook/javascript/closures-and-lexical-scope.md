@@ -2320,11 +2320,13 @@ through the handbook.
 
 ### React
 
-- `../react/stale-closures.md`
-- `../react/effect-cleanup.md`
-- `../react/custom-hooks.md`
-- `../react/memoization.md`
-- `../react/derived-state.md`
+- [Controlled Components](../react/controlled-components.md)
+- [Stale Closures](../react/stale-closures.md)
+- [Effect Cleanup](../react/effect-cleanup.md)
+- [Custom Hooks](../react/custom-hooks.md)
+- [Memoization](../react/memoization.md)
+- [Derived State](../react/derived-state.md)
+- [Component Composition](../react/component-composition.md)
 
 ### TanStack Query
 

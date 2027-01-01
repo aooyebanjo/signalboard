@@ -5749,11 +5749,13 @@ tests for the pure core.
 
 ### React
 
-- Derived State — planned: ../react/derived-state.md
-- Effect Cleanup — planned: ../react/effect-cleanup.md
-- Custom Hooks — planned: ../react/custom-hooks.md
-- Memoization — planned: ../react/memoization.md
-- Component Composition — planned: ../react/component-composition.md
+- [Controlled Components](../react/controlled-components.md)
+- [Derived State](../react/derived-state.md)
+- [Controlled Components](../react/controlled-components.md)
+- [Stale Closures](../react/stale-closures.md)
+- [Custom Hooks](../react/custom-hooks.md)
+- [Memoization](../react/memoization.md)
+- [Component Composition](../react/component-composition.md)
 
 ### TanStack Query
 

@@ -4034,7 +4034,7 @@ through the handbook.
 
 ### React
 
-- `../react/effect-cleanup.md`
+- [Effect Cleanup](../react/effect-cleanup.md)
 - `../react/stale-closures.md`
 - `../react/custom-hooks.md`
 - `../react/derived-state.md`
